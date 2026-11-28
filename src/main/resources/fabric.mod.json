@@ -13,6 +13,7 @@
 		"issues": "https://github.com/Milopadma/tabtime/issues"
 	},
 	"license": "MIT",
+	"icon": "assets/tabtime/icon.png",
 	"environment": "server",
 	"entrypoints": {
 		"main": [

@@ -1,3 +1,5 @@
+<img src="assets/icon.png" width="96" alt="">
+
 # Tab Time
 
 Tab Time is a server-side Fabric mod that shows every player's total playtime in the tab list, including players who are offline.
@@ -6,6 +8,8 @@ Tab Time is a server-side Fabric mod that shows every player's total playtime in
 - Players who have joined before but are offline are listed underneath in grey, like `Alex · offline · 1d 3h`.
 
 Players don't need to install anything, because the mod only runs on the server.
+
+![The tab list with an online player and an offline player](assets/tab-list.png)
 
 ## Requirements
 
