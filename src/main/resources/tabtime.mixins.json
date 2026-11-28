@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "dev.mylo.tabtime.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"PlayerInfoUpdatePacketAccessor",
+		"ServerPlayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
